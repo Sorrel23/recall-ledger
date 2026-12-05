@@ -1,4 +1,47 @@
 {
+ "cpsc-27102": {
+  "id": "cpsc-27102",
+  "slug": "product-27102-teton-outfitters-recalls-509-and-509-for-polaris-youth-tactical-2-0-he",
+  "source": "CPSC",
+  "category": "consumer-product",
+  "recall_number": "27102",
+  "event_id": "11085",
+  "title": "Teton Outfitters Recalls 509 and 509 for Polaris Youth Tactical 2.0 Helmets Due to Risk of Serious Injury from Lead Exposure; Violate Federal Lead Content Ban",
+  "product": "509 Youth Tactical 2.0 Helmets and 509 for Polaris Youth Tactical 2.0 Helmets",
+  "reason": "The helmet’s eye port gasket contains levels of lead that exceed the federal lead content ban. Lead is toxic if ingested by young children and can cause adverse health issues.",
+  "hazard_level": null,
+  "company": "Teton Outfitters LLC, dba 509, a Polaris subsidiary, of Rigby, Idaho",
+  "company_location": "China",
+  "date": "2026-12-03",
+  "report_date": "2026-12-03",
+  "classified_date": null,
+  "status": "Announced",
+  "voluntary": null,
+  "distribution": "Sold in the United States at Sold Online At:\nRide509.com and Polaris.com and at 509 and Polaris dealers nationwide from January 2022 through August 2026 for between $110 and $130.",
+  "states": [],
+  "nationwide": true,
+  "quantity": "About 8,680 (In addition, 1,800 units sold in Canada)",
+  "codes": "",
+  "remedy": "Consumers should stop using the “509” branded Youth Tactical 2.0 helmet immediately and contact 509 for instructions on how to determine if their helmet is included in the recall, and how to participate in the recall. Consumers will receive their choice of a refund (if purchased online) or a credit to be used on 509’s website.   \n\nConsumers should stop using the “509 for Polaris” branded Youth Tactical 2.0 helmet immediately and contact Polaris for instructions on how to determine if their helmet is included in the recall, and how to participate in the recall. Consumers will receive a credit to use at a Polaris dealership or on the Polaris website or a replacement helmet. \n\nAll recalled helmets should be discarded in the local household trash following the online destruction procedures. Consumers will be required to provide three photos of the destroyed helmet. Refund Replace",
+  "retailers": [
+   "Sold Online At:\nRide509.com and Polaris.com and at 509 and Polaris dealers nationwide from January 2022 through August 2026 for between $110 and $130."
+  ],
+  "images": [
+   {
+    "url": "https://cpsc.gov/s3fs-public/Teton1.png?VersionId=9hZWflUGKah0yV2V3OmnKGR0GKSuPlcS",
+    "caption": "Recalled 509 Youth Tactical 2.0 Helmets"
+   },
+   {
+    "url": "https://cpsc.gov/s3fs-public/Teton2.png?VersionId=oLt322EsRydShbOsspyaiB2Kp0kiIP.N",
+    "caption": "Recalled 509 for Polaris Youth Tactical 2.0 Helmets"
+   }
+  ],
+  "injuries": "None reported",
+  "description": "This recall involves 509 branded Youth Tactical 2.0 helmets sold in sizes Youth Small (YSM), Youth Medium (YMD), and Youth Large (YLG) in the following color combinations: Black Camouflage, Black Legacy (Black), Black/Red, Emerald (Teal/Black), Legacy (Black/White), Sharkskin (Blue/Red), Speedsta Coral (Black/Teal/Coral), and Teal Maroon. The 509 logo and “FIVE O NINE” are printed on the 509 helmets.  \n\nThis recall also involves 509 for Polaris Youth branded Tactical 2.0 helmets sold in sizes Youth Small (YSM), Youth Medium (YMD), and Youth Large (YLG) in the following color combinations: Gray, Black/Red, and Black. The 509 logo and “Polaris” are printed on the 509 for Polaris helmets.",
+  "consumer_contact": "509 toll-free at 877-743-3509 from 10 a.m. to 6 p.m. CT Monday through Friday, email at support@ride509.com or online at https://ride509.com/pages/recalls or  www.ride509.com and click on “Safety Recalls” under the “Support” column at the bottom of the page for more information.  \n\nPolaris toll-free at 800-765-2747 from 7 a.m. to 8 p.m. CT Monday through Friday and 10 a.m. to 2 p.m. CT Saturday or online at www.polaris.com and click on “Product Safety News” located under the “Safety” column at the bottom of the page. Consumers can also contact Polaris’ owner connections team at Owner.Connections@polaris.com or via an online forum accessible at https://www.polaris.com/en-us/off-road/owner-resources/help-center/email.",
+  "source_url": "https://cpsc.gov/Recalls/2027/Teton-Outfitters-Recalls-509-and-509-for-Polaris-Youth-Tactical-2-0-Helmets-Due-to-Risk-of-Serious-Injury-from-Lead-Exposure-Violate-Federal-Lead-Content-Ban",
+  "first_seen": "2026-12-05"
+ },
  "cpsc-27112": {
   "id": "cpsc-27112",
   "slug": "product-27112-harppa-expands-recall-of-convertible-high-chairs-due-to-risk-of-seriou",
@@ -180,7 +223,7 @@
   "recall_number": "27117",
   "event_id": "11084",
   "title": "Hunt Arsenal Recalls Climbing Stick Aiders Due to Risk of Serious Injury or Death from Fall Hazard",
-  "product": "Hunt Arsenal Recalls Climbing Stick Aiders Due to Risk of Serious Injury or Death from Fall Hazard",
+  "product": "MAXX STEP Double and Triple Climbing Stick Aiders",
   "reason": "The recalled climbing stick aiders’ support rope can pull apart or break while in use, posing a risk of serious injury or death from a fall hazard.",
   "hazard_level": null,
   "company": "Hunt Arsenal, LLC, of Frankenmuth, Michigan",
@@ -193,9 +236,9 @@
   "distribution": "Sold in the United States at Sold At:\nScheels, Bass Pro Shops and sporting goods stores nationwide and online at huntarsenal.com and MidwayUSA.com, June 2026 through October 2026 for between $59 and $69.",
   "states": [],
   "nationwide": true,
-  "quantity": "",
+  "quantity": "About 8,280",
   "codes": "",
-  "remedy": null,
+  "remedy": "Consumers should stop using the recalled double and triple climbing stick aiders immediately and register at https://www.huntarsenal.com/pages/recall for a free repair kit. The kit consists of a pre-assembled 3.5 mm rope, written instructions and a video to demonstrate the installation, free of charge. Consumers will be asked to upload a photograph of their aider and of the cut recalled ropes on the firm’s website. After installing the replacement ropes, consumers should throw the recalled ropes away in their household trash. Repair",
   "retailers": [
    "Sold At:\nScheels, Bass Pro Shops and sporting goods stores nationwide and online at huntarsenal.com and MidwayUSA.com, June 2026 through October 2026 for between $59 and $69."
   ],
