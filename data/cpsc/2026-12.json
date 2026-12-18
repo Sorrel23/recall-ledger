@@ -1197,6 +1197,61 @@
   "source_url": "https://www.cpsc.gov/Recalls/2027/Bashert-Recalls-Greaton-Treaton-and-Nutan-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability",
   "first_seen": "2026-12-17"
  },
+ "cpsc-27141": {
+  "id": "cpsc-27141",
+  "slug": "product-27141-black-decker-recalls-over-one-million-of-certain-dewalt-10-circular",
+  "source": "CPSC",
+  "category": "consumer-product",
+  "recall_number": "27141",
+  "event_id": "11116",
+  "title": "Black & Decker Recalls Over One Million of Certain DEWALT 10” Circular Saw Blades Due to Risk of Serious Injury from Puncture and Laceration Hazards",
+  "product": "DEWALT DWA11060 and DWA11080 10” Circular Saw Blades",
+  "reason": "The saw blade teeth can detach during use, posing a risk of puncture and laceration hazards from impacts by detached pieces.",
+  "hazard_level": null,
+  "company": "Black & Decker (U.S.) Inc., of Towson, Maryland",
+  "company_location": "Vietnam",
+  "date": "2026-12-17",
+  "report_date": "2026-12-17",
+  "classified_date": null,
+  "status": "Announced",
+  "voluntary": null,
+  "distribution": "Sold in the United States at Sold At:\nLowe’s, Ace Hardware, The Home Depot and other stores nationwide and online at lowes.com, amazon.com, acehardware.com, homedepot.com and other stores from August 2021 through October 2026 for between $39 and $50.",
+  "states": [],
+  "nationwide": true,
+  "quantity": "About 1,132,410 (In addition, about 115,580 in Canada)",
+  "codes": "",
+  "remedy": "Consumers should stop using the recalled saw blades immediately and call or email Black & Decker for a prepaid shipping label to return the recalled product for a full refund. Consumers will be asked to provide their full name, email address, mailing address, model and quantity of recalled saw blade(s) and a receipt photo (if available). A receipt is not required to participate in the recall. Refund",
+  "retailers": [
+   "Sold At:\nLowe’s, Ace Hardware, The Home Depot and other stores nationwide and online at lowes.com, amazon.com, acehardware.com, homedepot.com and other stores from August 2021 through October 2026 for between $39 and $50."
+  ],
+  "images": [
+   {
+    "url": "https://www.cpsc.gov/s3fs-public/Black1.jpg?VersionId=vtkGYlkS4U8GtmATs.42XlYHkPuL2q5r",
+    "caption": "Recalled DWA11080 DEWALT Circular Saw Blade, Black Version"
+   },
+   {
+    "url": "https://www.cpsc.gov/s3fs-public/Black2.jpg?VersionId=DlNxUbAuLaWEpL8dWkwv.YmkH3HJUxtJ",
+    "caption": "Recalled DWA11080 DEWALT Circular Saw Blade, Yellow Version"
+   },
+   {
+    "url": "https://www.cpsc.gov/s3fs-public/Black3.jpg?VersionId=nmT3sTk76LmDcA7u0HcKG3tl_uJdgCno",
+    "caption": "Recalled DWA11060 DEWALT Circular Saw Blade, Black Version"
+   },
+   {
+    "url": "https://www.cpsc.gov/s3fs-public/Black4.jpg?VersionId=4T8g0iloCGrkpfHsesyxzBrm6Br3KfSj",
+    "caption": "Recalled DWA11060 DEWALT Circular Saw Blade, Yellow Version"
+   },
+   {
+    "url": "https://www.cpsc.gov/s3fs-public/Black5.png?VersionId=WVsxuPqibgen6dYrwQ.6v9iW_6waTJ1h",
+    "caption": "Location of Date Code Marking on Rear of Blade Near the Arbor Hole, if Present"
+   }
+  ],
+  "injuries": "Black & Decker has received 35 reports of detached teeth on the recalled saw blades, including seven consumers hit by detached saw blade teeth. Four consumers received medical treatment for injuries to their head, face or eye, including two consumers whose wounds required stitches and one consumer who experienced permanent vision loss.",
+  "description": "This recall involves DWA11060 and DWA11080 10” diameter circular saw blades manufactured on or before September 16, 2026. The recalled blades are used on table saws and miter saws. The DWA11080 model blade includes 80 carbide teeth and the packaging advertised using the blades for “fine finish” cutting of hardwood, softwood, trim, sheet goods, melamine, non-ferrous metal, plastics and laminate flooring. The DWA11060 model blade includes 60 carbide teeth and the packaging advertised using the blades for “finish” cutting of hardwood, softwood, trim, sheet goods and melamine. The recalled products are either black with yellow and black printing or yellow with black printing. The recalled DWA11060 and DWA11080 blades were both sold as stand-alone products and in addition, the DWA11060 blades were included in multi-blade combination packs with model number DWA110CMB. All recalled saw blades are marked with the model number “DWA11060” or “DWA11080” and some recalled saw blades have a date code stamped near the arbor hole in the format “2026-Week Number-77.” All blades with model number DWA11060 or DWA11080 and no date code, or a date code with a Week Number less than or equal to 37 are included in the recall.",
+  "consumer_contact": "Black & Decker toll-free at 800-990-6421 from 8 a.m. to 6 p.m. ET Monday through Friday, email at recall@sbdinc.com or online at https://support.dewalt.com/hc/en-us/p/sawblades_recall or www.dewalt.com and click on “Recall Information” for more information.",
+  "source_url": "https://www.cpsc.gov/Recalls/2027/Black-Decker-Recalls-Over-One-Million-of-Certain-DEWALT-10-Circular-Saw-Blades-Due-to-Risk-of-Serious-Injury-from-Puncture-and-Laceration-Hazards",
+  "first_seen": "2026-12-18"
+ },
  "cpsc-27142": {
   "id": "cpsc-27142",
   "slug": "product-27142-compocloset-recalls-dry-flush-toilets-and-adapter-kits-due-to-risk-of",
@@ -1459,6 +1514,49 @@
   "source_url": "https://www.cpsc.gov/Recalls/2027/Preppy-Goose-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standard-for-Childrens-Sleepwear",
   "first_seen": "2026-12-17"
  },
+ "cpsc-27148": {
+  "id": "cpsc-27148",
+  "slug": "product-27148-right-way-light-recalls-funride-youth-all-terrain-vehicles-atvs-due",
+  "source": "CPSC",
+  "category": "consumer-product",
+  "recall_number": "27148",
+  "event_id": "11117",
+  "title": "Right Way Light Recalls Funride Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs",
+  "product": "Funride Youth All-Terrain Vehicles (ATVs)",
+  "reason": "The recalled youth ATVs violate the federal mandatory ATV safety standard, posing a risk of serious injury or death. The youth ATVs fail to meet mechanical suspension requirements, and are missing brake lights, reducing visibility of the youth ATVs to other vehicles, all posing a deadly crash hazard.  \n\n\nAdditionally, the youth ATVs lack a mandated CPSC-approved ATV action plan, which is required for any manufacturer or distributor to manufacture, import, sell, or distribute any newly assembled or unassembled ATV in the United States. ATV action plans are required to promote ATV safety and include free rider training, dissemination of safety information, age recommendations and other safety measures.",
+  "hazard_level": null,
+  "company": "Right Way Light, LLC, of Denver, Colorado",
+  "company_location": "China",
+  "date": "2026-12-17",
+  "report_date": "2026-12-17",
+  "classified_date": null,
+  "status": "Announced",
+  "voluntary": null,
+  "distribution": "Sold in the United States at Sold Online At:\nWayfair.com from September 2025 through May 2026 for about $560.",
+  "states": [],
+  "nationwide": true,
+  "quantity": "About 150",
+  "codes": "",
+  "remedy": "Consumers should stop using the recalled youth ATVs immediately and contact Right Way Light for a full refund. Consumers will be asked to call 917-204-9896 or email joyracer@163.com to register for the recall and receive instructions on how to return the recalled ATVs, which includes free ATV pick up and transportation. Refund",
+  "retailers": [
+   "Sold Online At:\nWayfair.com from September 2025 through May 2026 for about $560."
+  ],
+  "images": [
+   {
+    "url": "https://www.cpsc.gov/s3fs-public/Right1.png?VersionId=7tEkfKglXJJprlm1nfQNuG0QBpMevk5D",
+    "caption": "Recalled Funride Youth ATV, SKU FNOI1002 (black)"
+   },
+   {
+    "url": "https://www.cpsc.gov/s3fs-public/Right2.png?VersionId=1F_sc5CTTRUWOgSxyQQBbvlCfIcYXUNF",
+    "caption": "Recalled Funride Youth ATV, SKU FNOI1002 (blue)"
+   }
+  ],
+  "injuries": "None reported",
+  "description": "This recall involves Funride 36V 500W Electric Youth All-Terrain Vehicles (ATVs), sold under Wayfair SKU FNOI1002. The youth ATVs come in blue, black, red, and red/black colors. The youth ATVs do not have any distinguishing labels.",
+  "consumer_contact": "Right Way Light at 917-204-9896 from 9 a.m. to 5 p.m. ET Monday through Friday, or email joyracer@163.com.",
+  "source_url": "https://www.cpsc.gov/Recalls/2027/Right-Way-Light-Recalls-Funride-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs",
+  "first_seen": "2026-12-18"
+ },
  "cpsc-27149": {
   "id": "cpsc-27149",
   "slug": "product-27149-there-for-you-recalls-light-up-party-banners-due-to-risk-of-serious-in",
@@ -1482,7 +1580,7 @@
   "nationwide": true,
   "quantity": "About 4,596",
   "codes": "",
-  "remedy": "Consumers should stop using the recalled banners immediately and contact There For You for a full refund. Consumers should write “RECALLED” in permanent marker on the banner, throw the product away and email a photo of the disposed product to oumuamua.recall@guasslee.com. \n\n\nNote: Coin batteries are hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures.",
+  "remedy": "Consumers should stop using the recalled banners immediately and contact There For You for a full refund. Consumers should write “RECALLED” in permanent marker on the banner, throw the product away and email a photo of the disposed product to oumuamua.recall@guasslee.com. \n\n\nNote: Coin batteries are hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures. Refund",
   "retailers": [
    "Sold Online At:\nAmazon.com from June 2024 through September 2025 for about $16.",
    "Hangzhou Shuairun Technology Co., Ltd. dba There For You, of China"
@@ -1553,6 +1651,46 @@
   "consumer_contact": "Vanderhall North America by email at inquiry@vanderhallusa.com or online at https://dealer.vanderhallusa.com/contact or https://vanderhallusa.com/safety/, under the name of “Vanderhall North America, LLC Recalls Motor Software Update” for more information.",
   "source_url": "https://www.cpsc.gov/Recalls/2027/Vanderhall-Expands-Recall-of-Brawley-GTS-Electric-Recreational-Off-road-Vehicles-ROVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Injury-and-Crash-Hazard",
   "first_seen": "2026-12-17"
+ },
+ "cpsc-27151": {
+  "id": "cpsc-27151",
+  "slug": "product-27151-zzztli-recalls-imsgvifo-roll-up-bamboo-blinds-due-to-risk-of-serious-i",
+  "source": "CPSC",
+  "category": "consumer-product",
+  "recall_number": "27151",
+  "event_id": "11115",
+  "title": "ZZZTLI Recalls IMSGVIFO Roll-Up Bamboo Blinds Due to Risk of Serious Injury or Death from Strangulation and Entanglement Hazards; Violate Federal Regulations for Window Coverings",
+  "product": "IMSGVIFO Roll-Up Bamboo Blinds",
+  "reason": "The recalled blinds have long operating cords and accessible inner cords that pose a risk of serious injury or death to children from strangulation and entanglement hazards, which present a substantial product hazard to consumers. The blinds are in violation of the federal regulations for window coverings",
+  "hazard_level": null,
+  "company": "",
+  "company_location": "China",
+  "date": "2026-12-17",
+  "report_date": "2026-12-17",
+  "classified_date": null,
+  "status": "Announced",
+  "voluntary": null,
+  "distribution": "Sold in the United States at Sold Online At:\nAmazon.com from November 2025 through October 2026 for about $35., Shaanxi Kakatengfan Trading Co., Ltd., dba ZZZTLI, of China",
+  "states": [],
+  "nationwide": true,
+  "quantity": "About 210",
+  "codes": "",
+  "remedy": "Consumers should stop using the recalled blinds immediately and contact ZZZTLI for a full refund. Consumers will be asked to destroy the blinds by cutting the cords and writing “RECALLED” on the blinds’ headrail in permanent marker. A photo of the destroyed product should be sent to imsgviforecall@outlook.com. Consumers should then dispose of the product. Refund",
+  "retailers": [
+   "Sold Online At:\nAmazon.com from November 2025 through October 2026 for about $35.",
+   "Shaanxi Kakatengfan Trading Co., Ltd., dba ZZZTLI, of China"
+  ],
+  "images": [
+   {
+    "url": "https://www.cpsc.gov/s3fs-public/ZZZTLI1.png?VersionId=Q1s3zt_aLbWEXwDpefxi5JH71snhgNR1",
+    "caption": "Recalled IMSGVIFO Roll-Up Bamboo Blind"
+   }
+  ],
+  "injuries": "None reported",
+  "description": "This recall involves IMSGVIFO Roll-Up Bamboo Blinds, model ZL-TH001. The blinds come in bamboo color and measure 72 inches long and 35 inches wide. The blinds consist of narrow horizontal woven bamboo slats, a top mounting rail and cords used to raise and lower the blinds. The blinds do not have any labels.",
+  "consumer_contact": "ZZZTLI by email at imsgviforecall@outlook.com",
+  "source_url": "https://www.cpsc.gov/Recalls/2027/ZZZTLI-Recalls-IMSGVIFO-Roll-Up-Bamboo-Blinds-Due-to-Risk-of-Serious-Injury-or-Death-from-Strangulation-and-Entanglement-Hazards-Violate-Federal-Regulations-for-Window-Coverings",
+  "first_seen": "2026-12-18"
  },
  "cpsc-27152": {
   "id": "cpsc-27152",
@@ -1639,5 +1777,48 @@
   "consumer_contact": "CLAM Outdoors at 763-231-4120 from 8 a.m. to 5 p.m. ET Monday through Friday, by email at recall@clamoutdoors.com, or online at https://clamoutdoors.com/pages/hand-warmer-recall or https://clamoutdoors.com/ and click on “PRODUCT RECALLS” at the top of the page for more information.",
   "source_url": "https://www.cpsc.gov/Recalls/2027/CLAM-Outdoors-Recalls-Rechargeable-Hand-Warmers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
   "first_seen": "2026-12-17"
+ },
+ "cpsc-27154": {
+  "id": "cpsc-27154",
+  "slug": "product-27154-propain-recalls-spindrift-5-al-mountain-bicycles-due-to-risk-of-seriou",
+  "source": "CPSC",
+  "category": "consumer-product",
+  "recall_number": "27154",
+  "event_id": "11118",
+  "title": "Propain Recalls Spindrift 5 AL Mountain Bicycles Due to Risk of Serious Injury or Death from Fall Hazard",
+  "product": "Propain Spindrift 5 AL Mountain Bicycles",
+  "reason": "The recalled bicycles’ frame can develop a hairline fracture near a weld, causing the head tube to separate, posing a risk of serious injury or death from a fall hazard.",
+  "hazard_level": null,
+  "company": "Propain Bicycles North America, of Vancouver, Washington",
+  "company_location": "Taiwan",
+  "date": "2026-12-17",
+  "report_date": "2026-12-17",
+  "classified_date": null,
+  "status": "Announced",
+  "voluntary": null,
+  "distribution": "Sold in the United States at Sold Online At:\nPropain-bikes.com from August 2024 through May 2026 for about $4,300.",
+  "states": [],
+  "nationwide": true,
+  "quantity": "About 157",
+  "codes": "",
+  "remedy": "Consumers should stop using the mountain bikes immediately and visit https://service.propain-bikes.com/en_US/recall-spindrift-5-al-usa to check the bicycle’s serial number. Consumers whose bicycles are included in the recall should register for a free repair. Propain will provide a replacement frame and pay labor costs up to $300 for a local bicycle shop technician to rebuild the bicycle using the replacement frame. Repair",
+  "retailers": [
+   "Sold Online At:\nPropain-bikes.com from August 2024 through May 2026 for about $4,300."
+  ],
+  "images": [
+   {
+    "url": "https://www.cpsc.gov/s3fs-public/Propain1.png?VersionId=WGOaJiYPh2EFR1uQp3R3RBx61ygiP1UY",
+    "caption": "Recalled Spindrift 5 AL Mountain Bicycle size small and medium"
+   },
+   {
+    "url": "https://www.cpsc.gov/s3fs-public/Propain2.png?VersionId=g.SF6yhp7CG62aItZJTeYNNd_Kwr0hxB",
+    "caption": "Recalled Spindrift 5 AL Mountain Bicycle serial code on bottom bracket"
+   }
+  ],
+  "injuries": "The firm has received three reports of the frame cracking, including one report of a minor bruising injury.",
+  "description": "This recall involves Spindrift 5 AL full-suspension mountain bicycles with aluminum alloy frames. The bicycles were sold in silver, lavender and green, and in small and medium frame sizes. The “Propain” logo appears on both sides of the upper portion of the down tube. The serial number is located under the frame on the bottom bracket. Consumers can determine whether their bicycle is affected by entering the serial number on the company’s recall website listed above.",
+  "consumer_contact": "Propain toll-free at 888-867-7739 from 9 a.m. to 5 p.m. PT Monday through Friday, email at replacementprograms@propain-bikes.com or online at https://service.propain-bikes.com/en_US/recall-spindrift-5-al-usa and www.propain-bikes.com/US and click on “Recall” at the bottom of the page for more information.",
+  "source_url": "https://www.cpsc.gov/Recalls/2027/Propain-Recalls-Spindrift-5-AL-Mountain-Bicycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard%E2%80%AF",
+  "first_seen": "2026-12-18"
  }
 }
