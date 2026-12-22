@@ -1,0 +1,32 @@
+{
+ "fda-drug-d-0204-2027": {
+  "id": "fda-drug-d-0204-2027",
+  "slug": "drug-d-0204-2027-anecream5-lidocaine-5-anorectal-cream-net-wt-30-grams-dist-by-foc",
+  "source": "FDA",
+  "category": "drug",
+  "recall_number": "D-0204-2027",
+  "event_id": "100520",
+  "title": "Anecream5 Lidocaine 5% Anorectal Cream recall (BioMed Laboratories, LLC.)",
+  "product": "Anecream5 Lidocaine 5% Anorectal Cream, Net Wt. 30 grams, Dist by: Focus Health Group 5802 Kingston Pike, Knoxville TN 37919, NDC 24357-702-30",
+  "reason": "Stability Data Does Not Support Expiry",
+  "hazard_level": "Class II",
+  "company": "BioMed Laboratories, LLC.",
+  "company_location": "Dallas, TX, United States",
+  "date": "2026-12-03",
+  "report_date": "2026-12-16",
+  "classified_date": "2026-12-09",
+  "status": "Ongoing",
+  "voluntary": "Voluntary: Firm initiated",
+  "distribution": "USA Nationwide",
+  "states": [],
+  "nationwide": true,
+  "quantity": "56,472 tubes",
+  "codes": "Lot#: 010014, Exp 12/31/2026; 0001887140, Exp 6/30/2027;  0001904629, Exp 7/31/2027",
+  "remedy": null,
+  "retailers": [],
+  "images": [],
+  "injuries": null,
+  "source_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number:%22D-0204-2027%22",
+  "first_seen": "2026-12-22"
+ }
+}
